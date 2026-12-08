@@ -4,7 +4,7 @@ Automatically searches [lrclib.net](https://lrclib.net) or a compatible custom A
 
 ## Installation
 
-1. Download [lyrics.jsplugin.zip](../../releases/latest).
+1. Download [lyrics.jsplugin.zip](https://github.com/songloft-org/songloft-plugin-lyrics/releases/latest).
 2. Place it in Songloft's `data/jsplugins/` directory.
 3. Restart Songloft.
 

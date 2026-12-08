@@ -4,7 +4,7 @@
 
 ## 安装
 
-1. 下载 [lyrics.jsplugin.zip](../../releases/latest)
+1. 下载 [lyrics.jsplugin.zip](https://github.com/songloft-org/songloft-plugin-lyrics/releases/latest)
 2. 放入 Songloft 的 `data/jsplugins/` 目录
 3. 重启 Songloft
 
